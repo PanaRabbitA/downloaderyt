@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoDownloader</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="gradient-text">Neo</span>Downloader</h1>
+            <p>Descarga desde YouTube, Spotify, TikTok, Instagram y más.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="url-input" placeholder="Pega el enlace (YouTube, Spotify, etc.) aquí...">
+                <button id="search-btn">Buscar</button>
+            </div>
+
+            <div id="loader" class="loader hidden"></div>
+            <div id="error-message" class="error-message hidden"></div>
+
+            <div id="video-info" class="video-info hidden">
+                <div class="video-card">
+                    <img id="thumbnail" src="" alt="Miniatura del video">
+                    <div class="info-content">
+                        <h2 id="video-title">Título del video</h2>
+                        <div class="controls">
+                            <select id="format-select">
+                                <option value="">Selecciona una calidad...</option>
+                            </select>
+                            <button id="download-btn">Descargar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="download-status" class="download-status hidden">
+                <p id="status-text">Descargando...</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
